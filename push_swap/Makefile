@@ -5,7 +5,7 @@ CFLAGS	= -Wall -Wextra -Werror
 SRCS	= push_swap.c init_stacks.c new_node.c append_node.c free_stack.c \
 		  is_sorten.c utils.c parse_flags.c parse_number.c \
 		  parse_duplicates.c parse_args.c stack_queries.c disorder.c rank.c \
-		  swap.c push.c rotate.c reverse_rotate.c
+		  swap.c push.c rotate.c reverse_rotate.c selection.c
 OBJS	= $(SRCS:.c=.o)
 
 all: $(NAME)

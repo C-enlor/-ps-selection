@@ -17,7 +17,11 @@ int	main(int argc, char **argv)
 		status = 1;
 	}
 	else
+	{
 		assign_ranks(&a);
+		if (mode == SIMPLE)
+			selection_sort(&a, &b);
+	}
 	free_stack(&a);
 	free_stack(&b);
 	return (status);

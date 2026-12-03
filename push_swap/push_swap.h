@@ -65,6 +65,9 @@ double	compute_disorder(t_stack *stack);
 void	assign_ranks(t_stack *stack);
 int		check_ranks(t_stack *stack);
 
+/* ordenacion */
+void	selection_sort(t_stack *a, t_stack *b);
+
 /* parser */
 int		parse_args(int argc, char **argv, t_stack *a, t_mode *mode);
 int		parse_mode(char *arg, t_mode *mode);
